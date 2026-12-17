@@ -1,0 +1,11 @@
+cat << 'EOF' > ~/.local/share/ai_agent/.gitignore
+__pycache__/
+*.py[cod]
+data/
+*.ttf
+*.otf
+*.woff
+*.woff2
+.DS_Store
+EOF
+
